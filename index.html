@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cap Réussite — Réussite scolaire</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #162033;
+      --muted: #52607a;
+      --primary: #2563eb;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+    }
+    header p { margin: 0.5rem auto 0; max-width: 620px; opacity: 0.95; }
+    nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 1.25rem;
+      justify-content: center;
+      padding: 0.85rem 1rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--primary); }
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      display: grid;
+      gap: 1.25rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    section, article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+    h2 { margin-top: 0; font-size: 1.25rem; }
+    ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 2rem 1rem;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cap Réussite</h1>
+    <p>Des méthodes simples, une organisation réaliste et de bonnes habitudes pour réussir à l’école.</p>
+  </header>
+
+  <nav>
+    <a href="#methodes">Méthodes</a>
+    <a href="#organisation">Organisation</a>
+    <a href="#bien-etre">Bien-être</a>
+    <a href="#aimez le travaille">Aimer le travaille</a>
+    <a href="#conclusion">À retenir</a>
+  </nav>
+
+  <main>
+    <div class="grid">
+      <article id="methodes">
+        <h2>Méthodes efficaces</h2>
+        <ul>
+          <li><strong>Rappel actif :</strong> se tester sans regarder le cours.</li>
+          <li><strong>Répétition espacée :</strong> revoir à J+1, J+3, J+7.</li>
+          <li><strong>Fiches synthétiques :</strong> mots-clés, schémas, exemples.</li>
+        </ul>
+      </article>
+
+      <article id="organisation">
+        <h2>Organisation</h2>
+        <ul>
+          <li><strong>Sessions courtes :</strong> 25–45 min avec pauses.</li>
+          <li><strong>Priorités :</strong> commencer par la tâche la plus difficile.</li>
+          <li><strong>Anticipation :</strong> préparer le sac la veille.</li>
+        </ul>
+      </article>
+
+      <article id="bien-etre">
+        <h2>Bien-être</h2>
+        <ul>
+          <li><strong>Sommeil régulier :</strong> indispensable pour la mémoire.</li>
+          <li><strong>Moins de distractions :</strong> téléphone hors de portée.</li>
+          <li><strong>Demander de l’aide :</strong> professeurs, camarades, tutorat.</li>
+        </ul>
+      </article>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+      <article id="Aimer le travaille">
+        <h2>Aimer le travaille</h2>
+        <ul>
+          <li><strong>Avoir la volonter :</strong>il est très important d'avoir de la motivation avant d'executer les trois groupes de methodes sité avant. </li>
+        </ul>
+      </article>
+    </div>
+
+    <section id="conclusion">
+      <h2>À retenir</h2>
+      <p>La régularité bat toujours les révisions de dernière minute. Un petit objectif quotidien suffit à créer une vraie dynamique.</p>
+    </section>
+  </main>
+
+  <footer>
+    Projet scolaire — Réussite scolaire
+  </footer>
+</body>
+</html>
